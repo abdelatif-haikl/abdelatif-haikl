@@ -1,16 +1,19 @@
-## Hi there 👋
+# Abdelatif Haikl
 
-<!--
-**abdelatif-haikl/abdelatif-haikl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst working with SQL, Power BI, and Excel — with an industrial background in petroleum and railway technology.
 
-Here are some ideas to get you started:
+## What I do
+- Sales analysis: profit, COGS, margin, and regional performance
+- Power BI dashboards built on star-schema models with DAX measures
+- Market and competitor research with real pricing data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current project
+**Rikab** — R&D lead for a 16-person team building a 100% Egyptian electric scooter. Market sizing, competitor pricing (14 models), and a target selling price of 24,000 EGP against a 19,905 EGP bill of materials.
+
+## Background
+- Petroleum & Petrochemicals Technician, Alexandria Petroleum / Misr Petroleum (2023–2024)
+- Railway Technology & Modern Transport, Borg Al-Arab Technological University (2027)
+- Cisco Data Analytics certificate
+
+## Tools
+SQL · Power BI · Excel · AutoCAD
