@@ -21,3 +21,5 @@ SQL · Power BI · Excel · AutoCAD
 ## Certifications
 
 - HackerRank SQL (Advanced) — https://www.hackerrank.com/certificates/b0aa8a9e46e6
+- HackerRank SQL (Intermediate) — [certificate PDF](certifications/sql_intermediate_certificate.pdf)
+- HackerRank SQL (Basic) — [certificate PDF](certifications/sql_basic_certificate.pdf)
