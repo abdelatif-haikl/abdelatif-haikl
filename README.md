@@ -17,3 +17,7 @@ Data analyst working with SQL, Power BI, and Excel — with an industrial backgr
 
 ## Tools
 SQL · Power BI · Excel · AutoCAD
+
+## Certifications
+
+- HackerRank SQL (Advanced) — https://www.hackerrank.com/certificates/b0aa8a9e46e6
